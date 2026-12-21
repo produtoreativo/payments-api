@@ -46,3 +46,7 @@ terraform.tfstate
 # scripts/check-code-analysis.sh roda o scanner em container, que não suja a
 # tree; este ignore cobre quem rodar o sonar-scanner nativo na máquina.
 .scannerwork/
+
+# Salesforce CLI — metadados da org (não versionar)
+.sf/
+.sfdx/

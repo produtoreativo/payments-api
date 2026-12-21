@@ -1,0 +1,7 @@
+# Arquivos que controlam agentes, permissões e pipelines exigem revisão do owner.
+/.claude/          @cmilfont
+/.agents/          @cmilfont
+/.github/          @cmilfont
+/CLAUDE.md         @cmilfont
+/AGENTS.md         @cmilfont
+/api/scripts/      @cmilfont
